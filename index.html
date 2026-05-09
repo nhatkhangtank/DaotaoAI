@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viettel Networks - Đào tạo AI 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Mô phỏng font thương hiệu */
+        :root {
+            --viettel-red: #E30613;
+            --gray-background: #F5F5F5;
+            --text-main: #4A4A4A;
+        }
+        body { font-family: 'Inter', sans-serif; color: var(--text-main); background: var(--gray-background); }
+        .font-magistral { font-weight: 900; letter-spacing: -0.01em; }
+        .font-beausans { font-weight: 400; }
+        .section-gap { padding-top: 80px; padding-bottom: 80px; }
+        .grid-8 { gap: 32px; } /* 8px * 4 */
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="bg-white/90 backdrop-blur-md sticky top-0 z-50 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-[#E30613] flex items-center justify-center rounded-sm">
+                    <span class="text-white font-bold text-xs">VNT</span>
+                </div>
+                <span class="font-magistral text-xl text-[#E30613] tracking-tighter">VIETTEL NETWORKS</span>
+            </div>
+            <nav class="hidden md:flex space-x-8 font-semibold text-sm uppercase tracking-wider">
+                <a href="#goals" class="hover:text-[#E30613] transition-colors">Mục tiêu</a>
+                <a href="#curriculum" class="hover:text-[#E30613] transition-colors">Lộ trình</a>
+                <a href="#info" class="hover:text-[#E30613] transition-colors">Thông tin</a>
+            </nav>
+            <a href="#register" class="bg-[#E30613] text-white px-6 py-2 rounded-sm font-bold text-sm hover:opacity-90 transition-all duration-200">ĐĂNG KÝ</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-[#0A0A0A] text-white overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-6 py-24 md:py-32 flex flex-col items-center text-center relative z-10">
+            <div class="inline-block px-4 py-1 border border-[#E30613] text-[#E30613] text-xs font-bold mb-6 tracking-[0.2em] uppercase">
+                Internal Training Course
+            </div>
+            <h1 class="font-magistral text-5xl md:text-7xl mb-8 leading-tight">
+                ĐỘT PHÁ HIỆU SUẤT <br> <span class="text-[#E30613]">CÔNG VIỆC VỚI AI</span>
+            </h1>
+            <p class="max-w-2xl text-gray-400 text-lg md:text-xl font-beausans mb-12">
+                Làm chủ bộ công cụ <span class="text-white font-bold">Gemini, Claude, Canva</span> để tối ưu hóa 80% thời gian thiết kế và xây dựng nội dung chuyên nghiệp.
+            </p>
+            <div id="register" class="flex flex-col items-center">
+                <button class="bg-[#E30613] text-white px-10 py-5 text-xl font-magistral rounded-sm hover:scale-105 transition-all duration-200 ease-out shadow-lg shadow-[#E30613]/20">
+                    ĐĂNG KÝ NGAY - HẠN CHÓT 06/5
+                </button>
+                <p class="mt-4 text-sm text-gray-500 font-beausans italic uppercase tracking-widest">Dành riêng cho CBCNV Viettel Networks</p>
+            </div>
+        </div>
+        <!-- Decorative AI Grid Background -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#E30613 1px, transparent 1px); background-size: 32px 32px;"></div>
+    </section>
+
+    <!-- Section: Mục tiêu -->
+    <section id="goals" class="section-gap bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="font-magistral text-4xl text-[#0A0A0A] mb-6 uppercase">Mục tiêu <br><span class="text-[#E30613]">Đào tạo</span></h2>
+                    <div class="w-20 h-1.5 bg-[#E30613] mb-8"></div>
+                    <p class="text-xl leading-relaxed mb-6">Chương trình giúp CBCNV nâng cấp <strong>Khung năng lực (KNL)</strong> số, đáp ứng tiêu chuẩn nhân sự 4.0 tại VTNet.</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center space-x-3">
+                            <span class="w-6 h-6 bg-[#E30613] text-white rounded-full flex items-center justify-center text-xs">✓</span>
+                            <span>Tối ưu hóa kỹ năng tạo Slide báo cáo tự động.</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="w-6 h-6 bg-[#E30613] text-white rounded-full flex items-center justify-center text-xs">✓</span>
+                            <span>Thiết kế Landing Page thực chiến phục vụ công việc.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-[#F5F5F5] p-2 border border-gray-200">
+                    <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&q=80&w=800" alt="AI Tech" class="grayscale hover:grayscale-0 transition-all duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Lộ trình đào tạo -->
+    <section id="curriculum" class="section-gap bg-[#F5F5F5]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-magistral text-4xl uppercase">Lộ trình đào tạo <span class="text-[#E30613]">(3.5 Giờ)</span></h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Cơ bản -->
+                <div class="bg-white p-10 border-t-8 border-[#E30613] hover:shadow-2xl transition-shadow duration-300">
+                    <span class="text-6xl font-magistral text-gray-100 block mb-4">01</span>
+                    <h3 class="font-magistral text-2xl mb-4">PHẦN CƠ BẢN</h3>
+                    <p class="text-gray-500 font-beausans">Tạo Slide chuyên nghiệp từ nội dung có sẵn bằng Prompt Engineering. Ứng dụng nhận dạng thương hiệu Viettel Networks chuẩn xác trên mọi trang nội dung.</p>
+                </div>
+                <!-- Nâng cao -->
+                <div class="bg-[#0A0A0A] text-white p-10 border-t-8 border-[#E30613] hover:shadow-2xl transition-shadow duration-300">
+                    <span class="text-6xl font-magistral text-white/10 block mb-4">02</span>
+                    <h3 class="font-magistral text-2xl mb-4">PHẦN NÂNG CAO</h3>
+                    <p class="text-gray-400 font-beausans text-white/80">Xây dựng bộ kỹ năng AI Skill cá nhân hóa. Thực hành thiết kế Landing Page thực tế ứng dụng trong trình bày dự án, CV và bài giảng số.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Thông tin tổ chức -->
+    <section id="info" class="section-gap bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="flex flex-col items-center text-center p-8 border border-gray-100">
+                    <div class="text-[#E30613] mb-4 text-3xl">📅</div>
+                    <h4 class="font-bold uppercase mb-2">Thời gian</h4>
+                    <p>8h30 - 12h00 <br> Thứ 6 (08/5/2026)</p>
+                </div>
+                <div class="flex flex-col items-center text-center p-8 border border-gray-100 bg-[#0A0A0A] text-white">
+                    <div class="text-[#E30613] mb-4 text-3xl">📍</div>
+                    <h4 class="font-bold uppercase mb-2">Địa điểm</h4>
+                    <p>Tầng G - Tòa nhà Thái Bình <br> hoặc Online qua Zoom</p>
+                </div>
+                <div class="flex flex-col items-center text-center p-8 border border-gray-100">
+                    <div class="text-[#E30613] mb-4 text-3xl">🎙️</div>
+                    <h4 class="font-bold uppercase mb-2">Người hướng dẫn</h4>
+                    <p>Đ/c Đỗ Thị Ngát <br> Phòng Nhân sự</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Yêu cầu đầu ra -->
+    <section class="section-gap bg-[#E30613] text-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="font-magistral text-3xl mb-8 uppercase">Yêu cầu đầu ra & Chứng chỉ</h2>
+            <div class="bg-white/10 backdrop-blur-lg border border-white/20 p-10 rounded-sm">
+                <p class="text-2xl font-beausans mb-6">Sản phẩm cuối khóa được chấm điểm tự động bằng <strong>Hệ thống AI</strong></p>
+                <div class="text-5xl font-magistral mb-6">≥ 7.0</div>
+                <p class="uppercase tracking-widest text-sm">Điểm tối thiểu để cấp chứng chỉ hoàn thành</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#0A0A0A] text-white py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-8 md:mb-0">
+                <div class="flex items-center space-x-2 mb-4">
+                    <span class="font-magistral text-2xl text-[#E30613]">VIETTEL NETWORKS</span>
+                </div>
+                <p class="text-gray-500 text-sm">Bản quyền © 2026 VTNet. <br> Tập đoàn Công nghiệp - Viễn thông Quân đội.</p>
+            </div>
+            <div class="text-center md:text-right">
+                <h5 class="font-bold mb-4 uppercase text-[#E30613]">Thông tin liên hệ</h5>
+                <p class="text-lg">Đ/c Mai Ngọc Minh</p>
+                <p class="text-[#E30613] font-bold text-xl">0989 208 017</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
